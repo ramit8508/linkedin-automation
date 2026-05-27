@@ -13,6 +13,6 @@ services:
       - key: PORT
         value: 10000
       - key: MONGODB_URI
-        sync: false          # set manually in Render dashboard
+        sync: false          
       - key: ALLOWED_ORIGIN
-        sync: false          # set to your Vercel URL after deploying frontend
+        sync: false          

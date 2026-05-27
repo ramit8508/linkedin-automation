@@ -1,0 +1,36 @@
+# ============================
+# LinkedIn Automation - .gitignore
+# ============================
+
+# Environment Variables (NEVER commit these)
+.env
+
+# Node Modules
+node_modules/
+
+# CSV Output Data
+data/recruiters.csv
+
+# Screenshots (error captures)
+screenshots/
+
+# Resume (personal file)
+assets/resume.pdf
+
+# Logs
+logs/
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Playwright temp files
+test-results/
+playwright-report/

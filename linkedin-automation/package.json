@@ -1,0 +1,35 @@
+{
+  "name": "linkedin-automation",
+  "version": "1.0.0",
+  "description": "LinkedIn Job Post Scraper & Automated Email Sender using Playwright and Nodemailer",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js",
+    "dev": "node --watch main.js",
+    "install-browsers": "npx playwright install chromium",
+    "test-login": "node linkedinLogin.js",
+    "test-scraper": "node linkedinScraper.js",
+    "test-email": "node emailSender.js"
+  },
+  "keywords": [
+    "linkedin",
+    "automation",
+    "playwright",
+    "scraper",
+    "nodemailer",
+    "email",
+    "job-search"
+  ],
+  "author": "Candidate",
+  "license": "ISC",
+  "dependencies": {
+    "csv-parse": "^5.5.3",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^16.4.5",
+    "nodemailer": "^8.0.7",
+    "playwright": "^1.44.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
